@@ -1,0 +1,9 @@
+{
+ "go": {
+  "vmrss_kb": 54520,
+  "vmhwm_kb": 114960,
+  "pss_kb": 54516,
+  "threads": 22,
+  "procs": 1
+ }
+}

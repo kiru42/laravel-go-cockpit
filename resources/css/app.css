@@ -1,0 +1,138 @@
+@import 'tailwindcss';
+/* self-hosted fonts: the CSP allows no third-party origin */
+@import '@fontsource/inter/latin-400.css';
+@import '@fontsource/inter/latin-500.css';
+@import '@fontsource/inter/latin-600.css';
+@import '@fontsource/bricolage-grotesque/latin-700.css';
+@import './palettes.css';
+@import '@fontsource/bricolage-grotesque/latin-800.css';
+
+@source '../js';
+
+@source not '../../storage';
+
+/* « Paliers » look of the cockpit, palette Crème & jaune: ink frames, hard offset shadows, Bricolage headings + Inter. */
+@theme {
+    --font-sans: Inter, ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji';
+    --font-head: 'Bricolage Grotesque', Inter, ui-sans-serif, system-ui, sans-serif;
+
+    --color-bg: #f4efe3;
+    --color-panel: #fffdf8;
+    --color-sunk: #ece5d6;
+    --color-ink: #2b2722;
+    --color-muted: #5f574c;
+    --color-line: #e2dacb;
+    --color-accent: #ffdf6b;
+    --color-accent-ink: #2b2722;
+    --color-state-ink: #2b2722;
+    --color-accent-strong: #c9971c;
+    --color-late-ink: #b3261e;
+    --color-high-ink: #8a5300;
+    --color-done: #c9f2d6;
+    --color-late: #ff7575;
+    --color-info: #cde1f8;
+    --color-side: #2b2722;
+    --color-side-ink: #f4efe3;
+    --color-side-muted: #bdb4a5;
+
+    --shadow-hard: 4px 4px 0 #2b2722;
+    --shadow-hard-sm: 2px 2px 0 #2b2722;
+}
+
+body {
+    background: var(--color-bg);
+    color: var(--color-ink);
+}
+
+.prose-note {
+    font-size: 16px;
+    line-height: 1.65;
+}
+.prose-note h2 {
+    font-family: var(--font-head);
+    font-weight: 800;
+    font-size: 22px;
+    margin: 1.6em 0 0.5em;
+}
+.prose-note h3 {
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 18px;
+    margin: 1.3em 0 0.4em;
+}
+.prose-note p,
+.prose-note ul,
+.prose-note ol,
+.prose-note table,
+.prose-note pre,
+.prose-note blockquote {
+    margin: 0 0 0.9em;
+}
+.prose-note ul {
+    list-style: disc;
+    padding-left: 1.4em;
+}
+.prose-note ol {
+    list-style: decimal;
+    padding-left: 1.4em;
+}
+.prose-note li {
+    margin: 0.15em 0;
+}
+.prose-note a {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+.prose-note a:hover {
+    background: var(--color-accent);
+}
+.prose-note code {
+    background: var(--color-sunk);
+    border-radius: 4px;
+    padding: 0 4px;
+    font-size: 0.9em;
+}
+.prose-note pre {
+    background: var(--color-sunk);
+    padding: 12px;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+.prose-note blockquote {
+    border: 1px solid var(--color-line);
+    background: var(--color-sunk);
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+.prose-note table {
+    border-collapse: collapse;
+    display: block;
+    overflow-x: auto;
+}
+.prose-note th,
+.prose-note td {
+    border: 1px solid var(--color-line);
+    padding: 4px 10px;
+    text-align: left;
+}
+.prose-note th {
+    background: var(--color-sunk);
+}
+.prose-note input[type='checkbox'] {
+    margin-right: 6px;
+}
+.prose-note li:has(> input[type='checkbox']) {
+    list-style: none;
+    margin-left: -1.4em;
+}
+
+/* text on the state and accent fills: the palette's own ink (dark palettes have light ink on light fills) */
+.bg-accent,
+.bg-done,
+.bg-late,
+.bg-info {
+    color: var(--color-state-ink);
+}
+.bg-accent {
+    color: var(--color-accent-ink);
+}

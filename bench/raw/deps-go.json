@@ -1,0 +1,13 @@
+{
+ "commit": "9378466b990e",
+ "direct": 8,
+ "indirect_in_go_mod": 48,
+ "lock_packages": 152,
+ "in_artifact": 54,
+ "in_artifact_note": "modules linked into the binary (go list -deps), main module excluded",
+ "npm": {
+  "direct": 13,
+  "dev": 4,
+  "lock_packages": 228
+ }
+}

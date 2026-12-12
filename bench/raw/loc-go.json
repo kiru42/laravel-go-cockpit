@@ -1,0 +1,37 @@
+{
+ "lang": "go",
+ "root": "go",
+ "categories": {
+  "frontend": {
+   "files": 32,
+   "lines": 3435,
+   "code": 3397
+  },
+  "backend": {
+   "files": 86,
+   "lines": 7335,
+   "code": 6957
+  },
+  "backend_tests": {
+   "files": 31,
+   "lines": 2143,
+   "code": 2125
+  },
+  "frontend_tests": {
+   "files": 3,
+   "lines": 115,
+   "code": 113
+  },
+  "templates": {
+   "files": 1,
+   "lines": 19,
+   "code": 19
+  },
+  "css": {
+   "files": 2,
+   "lines": 573,
+   "code": 568
+  }
+ },
+ "commit": "9378466b990e"
+}

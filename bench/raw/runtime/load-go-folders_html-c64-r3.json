@@ -1,0 +1,32 @@
+{
+ "rps": 64.49461697135415,
+ "p50_ms": 802.434542,
+ "p95_ms": 2232.424345,
+ "p99_ms": 3198.4674750000004,
+ "avg_ms": 972.3257882469999,
+ "requests": 2000,
+ "ok_2xx": 2000,
+ "non_2xx": 0,
+ "errors": 0,
+ "status_codes": {
+  "200": 2000
+ },
+ "error_kinds": {},
+ "peak_vmrss_kb": 66936,
+ "cpu_s": 44.26,
+ "cpu_ms_per_1k_req": 22130.0,
+ "loadavg_before": [
+  "18.63",
+  "11.38",
+  "9.17"
+ ],
+ "loadavg_after": [
+  "13.13",
+  "10.74",
+  "9.03"
+ ],
+ "app": "go",
+ "scenario": "folders_html",
+ "concurrency": 64,
+ "run": 3
+}

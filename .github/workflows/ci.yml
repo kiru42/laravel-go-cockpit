@@ -1,0 +1,53 @@
+name: ci
+
+on:
+    pull_request:
+    push:
+        branches: [main]
+
+permissions:
+    contents: read
+
+concurrency:
+    group: ci-${{ github.ref }}
+    cancel-in-progress: true
+
+jobs:
+    check:
+        runs-on: ubuntu-latest
+        timeout-minutes: 15
+        steps:
+            - uses: actions/checkout@v4
+
+            - uses: actions/setup-node@v4
+              with:
+                  node-version: 24
+                  cache: npm
+
+            - uses: actions/setup-go@v5
+              with:
+                  go-version-file: go.mod
+
+            - name: Frontend dependencies
+              run: npm ci
+
+            - name: Frontend lint, format and types
+              run: npm run check
+
+            - name: Frontend tests (English for every text, palette contrast)
+              run: npm test
+
+            - name: Frontend build (the Go tests read its manifest)
+              run: npm run build
+
+            - name: Go vet
+              run: go vet ./...
+
+            - name: Go format
+              run: test -z "$(gofmt -l .)"
+
+            - name: Go tests
+              run: go test ./...
+
+            - name: Go build
+              run: go build -o app .

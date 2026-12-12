@@ -1,0 +1,32 @@
+{
+ "rps": 1004.0182335582736,
+ "p50_ms": 0.662363,
+ "p95_ms": 2.67538,
+ "p99_ms": 5.103813,
+ "avg_ms": 0.9822240538790951,
+ "requests": 30123,
+ "ok_2xx": 30123,
+ "non_2xx": 0,
+ "errors": 0,
+ "status_codes": {
+  "200": 30123
+ },
+ "error_kinds": {},
+ "peak_vmrss_kb": 44676,
+ "cpu_s": 23.91,
+ "cpu_ms_per_1k_req": 793.7456428642565,
+ "loadavg_before": [
+  "5.86",
+  "5.87",
+  "6.68"
+ ],
+ "loadavg_after": [
+  "5.67",
+  "5.86",
+  "6.65"
+ ],
+ "app": "go",
+ "scenario": "healthz",
+ "concurrency": 1,
+ "run": 1
+}
